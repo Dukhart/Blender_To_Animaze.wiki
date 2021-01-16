@@ -1,0 +1,2 @@
+Animaze expects your model in fbx format and a specific file structure for textures and animations.
+Selecting Animaze from the export options will export your model to a subfolder called Animaze in the structure expected by Animaze.
